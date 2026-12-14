@@ -1,0 +1,5 @@
+mcp>=2            # the MCP Python SDK; the server uses its 2.x API (mcp.server.mcpserver)
+ur_rtde>=1.6      # talks to Universal Robots arms and the URSim simulator (RTDE)
+pytest>=8         # runs the tests
+# Optional: the `look` tool takes a photo with a camera on this PC.
+# opencv-python>=4.8
