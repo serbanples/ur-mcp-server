@@ -4,7 +4,7 @@ An [MCP](https://modelcontextprotocol.io) server that lets Claude (or any MCP cl
 a built-in fake robot, the URSim simulator, or a real UR5e. Every move is checked against a workspace box before it is
 sent, watched while it runs, and checked again after it arrives.
 
-It was written for the "Robots Programming and AI" course, in the course repository
+I wrote it for the "Robots Programming and AI" course, in the course repository
 [`makeouthill9/course`](https://github.com/makeouthill9/course) (branch `mcp-start`), and is published here with the
 owner's permission. This repository holds only the MCP server and the robot library it needs.
 
