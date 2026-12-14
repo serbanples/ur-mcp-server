@@ -71,3 +71,7 @@ common/                      the robot library: connect (mock, URSim, real over 
                              the fake robot with forward kinematics, and the checked "easy" moves
 tools/start_sim.py           starts URSim in Docker
 ```
+
+## License
+
+[MIT](LICENSE).
